@@ -1,0 +1,4 @@
+Python is powerful. 
+Parallel processing improves performance. 
+This project handles large text efficiently. 
+It uses rule based sentiment analysis.
